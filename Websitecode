@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Northfield & Co. | A Beautiful Start in the Day</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --navy: #0E1A24;
+            --cream: #F5F1E8;
+            --green: #2E3F36;
+            --oak: #A67C52;
+            --text-dark: #1A1A1A;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--cream);
+            color: var(--text-dark);
+            line-height: 1.6;
+        }
+
+        h1, h2, h3 {
+            font-family: 'Cormorant Garamond', serif;
+            letter-spacing: 1px;
+        }
+
+        header {
+            background: var(--navy);
+            color: white;
+            padding: 20px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header h1 {
+            font-size: 24px;
+        }
+
+        nav a {
+            color: white;
+            margin-left: 25px;
+            text-decoration: none;
+            font-weight: 300;
+        }
+
+        nav a:hover {
+            opacity: 0.7;
+        }
+
+        .hero {
+            background: linear-gradient(rgba(14,26,36,0.6), rgba(14,26,36,0.6)), url('https://images.unsplash.com/photo-1506086679524-493c64fdfaa6') center/cover no-repeat;
+            color: white;
+            padding: 120px 20px;
+            text-align: center;
+        }
+
+        .hero h2 {
+            font-size: 56px;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            font-size: 20px;
+            margin-bottom: 30px;
+        }
+
+        .btn {
+            background: var(--oak);
+            color: white;
+            padding: 12px 28px;
+            border: none;
+            text-decoration: none;
+            font-size: 14px;
+            letter-spacing: 1px;
+            cursor: pointer;
+        }
+
+        .section {
+            padding: 80px 40px;
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 50px;
+            align-items: center;
+        }
+
+        .product-image img {
+            width: 100%;
+            border-radius: 6px;
+        }
+
+        .details ul {
+            list-style: none;
+            margin-top: 20px;
+        }
+
+        .details li {
+            margin-bottom: 10px;
+        }
+
+        .about {
+            background: white;
+            text-align: center;
+        }
+
+        footer {
+            background: var(--navy);
+            color: white;
+            padding: 40px;
+            text-align: center;
+            font-size: 14px;
+        }
+
+        .newsletter input {
+            padding: 10px;
+            width: 250px;
+            border: none;
+            margin-right: 10px;
+        }
+
+        .newsletter button {
+            padding: 10px 20px;
+            background: var(--oak);
+            border: none;
+            color: white;
+            cursor: pointer;
+        }
+
+        @media(max-width:768px) {
+            .hero h2 {
+                font-size: 36px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Northfield & Co.</h1>
+    <nav>
+        <a href="#product">Product</a>
+        <a href="#about">Our Story</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h2>A Beautiful Start in the Day</h2>
+    <p>Crafted for mornings that matter.</p>
+    <a href="#product" class="btn">Discover the Ritual</a>
+</section>
+
+<section id="product" class="section">
+    <div class="product-grid">
+        <div class="product-image">
+            <img src="https://images.unsplash.com/photo-1604908177225-7b5bfbcd1b7e" alt="Heritage Breakfast Jar">
+        </div>
+        <div>
+            <h2>The Heritage Breakfast Jar</h2>
+            <p>Made from crystal-clear borosilicate glass and crowned with a precision-fitted oak lid, this jar preserves freshness while adding warmth to your table.</p>
+            <p>Adorned with our signature bear emblem and the inscription <em>“A Beautiful Start in the Day”</em>, it embodies timeless simplicity.</p>
+
+            <div class="details">
+                <ul>
+                    <li>Solid oak lid with silicone seal</li>
+                    <li>Heat-resistant durable glass</li>
+                    <li>Signature engraved bear insignia</li>
+                    <li>Minimalist serif detailing</li>
+                </ul>
+            </div>
+
+            <br>
+            <button class="btn" onclick="addToCart()">Add to Cart</button>
+        </div>
+    </div>
+</section>
+
+<section id="about" class="section about">
+    <h2>Our Story</h2>
+    <p>Founded on the belief that tradition and modern living can coexist, Northfield & Co. creates timeless pieces for intentional homes.</p>
+    <p>We design objects meant to last — not only in material, but in meaning.</p>
+</section>
+
+<section id="contact" class="section">
+    <h2>Stay Connected</h2>
+    <p>Subscribe to receive early access and seasonal releases.</p>
+
+    <div class="newsletter">
+        <input type="email" placeholder="Your email address">
+        <button>Subscribe</button>
+    </div>
+</section>
+
+<footer>
+    <p>Northfield & Co. — Timeless Essentials for Thoughtful Living</p>
+    <p>&copy; 2026 Northfield & Co. All rights reserved.</p>
+</footer>
+
+<script>
+    function addToCart() {
+        alert("The Heritage Breakfast Jar has been added to your cart.");
+    }
+</script>
+
+</body>
+</html>
+
